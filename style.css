@@ -1,0 +1,65 @@
+
+
+
+/*Heading color change */
+h1 {
+color: rgb(20, 20, 20);
+background-color: rgb(31, 230, 147);
+}
+
+        h1 {
+            color: teal;
+        }
+
+        p {
+            color: crimson;
+}
+
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+h1 {
+    color: teal;
+    text-align: center;
+}
+
+h2 {
+    color: blue;
+}
+
+p {
+    color: crimson;
+}
+
+/* My Self */
+.myself {
+    color: red;
+}
+
+/* My University */
+.uni {
+    color: green;
+}
+
+/* My Hobbies */
+.hobbies {
+    color: blue;
+}
+
+.lead {
+    color: #0f766e;
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,95 @@
+
+/* Basic Settings */
+body {
+    margin: 0;
+    font-family:  Monospace,Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Hero Section */
+.hero {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.hero img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 15px;
+}
+
+.hero a {
+    display: block;
+    background-color: darkred;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 20px;
+    width: 150px;
+    border-radius: 10px;
+}
+
+/* General Section */
+.section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 15px;
+}
+/* Headings */
+h2 {
+    color: darkred;
+}
+
+/* Lists */
+li {
+    margin: 10px;
+}
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+}
+/* Form */
+form input,
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+input[type="submit"] {
+    background-color: darkgreen;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
